@@ -1,0 +1,1620 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=5.0, user-scalable=yes">
+    <title>Shree Ram Oil Industries</title>
+
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://sigmacodeee.github.io/shreeramoil/">
+<meta property="og:title" content="Shree Ram Oil Industries x Sigma Code">
+<meta property="og:description" content="Premium Quality Cotton Seed Oil & Industrial Solutions.">
+<meta property="og:image" content="https://sigmacodeee.github.io/shreeramoil/assets/images/logo.png"> 
+
+<meta property="twitter:card" content="summary_large_image">
+<meta property="twitter:title" content="Shree Ram Oil Industries x Sigma Code">
+<meta property="twitter:description" content="Premium Quality Cotton Seed Oil.">
+    <style>
+        @import url('https://fonts.googleapis.com/css2?family=Inter:wght@100;200;300;400;500;600;700;800&display=swap');
+
+        :root {
+            --gold: #C5A059;
+            --gold-light: #E4C68B;
+            --gold-dark: #A88344;
+            --gold-glow: rgba(197, 160, 89, 0.3);
+            --bg: #030303;
+            --bg-light: #0a0a0a;
+            --card: #080808;
+            --card-hover: #0c0c0c;
+            --text-muted: #7a7a7a;
+            --text-dim: #525252;
+            --border-dim: rgba(255, 255, 255, 0.05);
+            --border-glow: rgba(197, 160, 89, 0.2);
+            --shadow-sm: 0 4px 20px rgba(0, 0, 0, 0.5);
+            --shadow-md: 0 8px 30px rgba(0, 0, 0, 0.8);
+            --shadow-gold: 0 5px 25px rgba(197, 160, 89, 0.15);
+            --transition-fast: all 0.3s ease;
+            --transition-medium: all 0.5s cubic-bezier(0.4, 0, 0.2, 1);
+            --transition-slow: all 0.8s cubic-bezier(0.2, 0.8, 0.3, 1);
+            --transition-bounce: all 0.6s cubic-bezier(0.34, 1.56, 0.64, 1);
+        }
+
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            background-color: var(--bg);
+            color: #7a7a7a;
+            font-family: 'Inter', sans-serif;
+            overflow-x: hidden;
+            line-height: 1.6;
+            letter-spacing: 0.01em;
+            -webkit-font-smoothing: antialiased;
+            -moz-osx-font-smoothing: grayscale;
+            width: 100%;
+            position: relative;
+        }
+
+        body::before {
+            content: '';
+            position: fixed;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 100%;
+            background: radial-gradient(circle at 20% 30%, rgba(197, 160, 89, 0.03) 0%, transparent 40%),
+                        radial-gradient(circle at 80% 70%, rgba(197, 160, 89, 0.03) 0%, transparent 40%);
+            pointer-events: none;
+            z-index: -1;
+        }
+
+        h1,
+        h2,
+        h3,
+        h4 {
+            font-family: 'Inter', sans-serif;
+            color: white;
+            font-weight: 200;
+            letter-spacing: -0.02em;
+            line-height: 1.2;
+        }
+
+        p,
+        span,
+        a {
+            font-weight: 300;
+        }
+
+        a {
+            text-decoration: none;
+            color: inherit;
+        }
+
+        img {
+            max-width: 100%;
+            height: auto;
+        }
+
+        .container {
+            width: 100%;
+            max-width: 1280px;
+            margin: 0 auto;
+            padding: 0 16px;
+        }
+
+        /* Navigation - Fully Responsive with enhanced effects */
+        nav {
+            position: fixed;
+            width: 100%;
+            z-index: 1000;
+            padding: 16px 20px;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            background: rgba(0, 0, 0, 0.85);
+            backdrop-filter: blur(12px);
+            border-bottom: 1px solid var(--border-dim);
+            transition: var(--transition-medium);
+            animation: navSlideDown 0.8s ease forwards;
+        }
+
+        @keyframes navSlideDown {
+            0% { transform: translateY(-100%); opacity: 0; }
+            100% { transform: translateY(0); opacity: 1; }
+        }
+
+        nav:hover {
+            background: rgba(0, 0, 0, 0.95);
+            border-bottom-color: var(--border-glow);
+        }
+
+        .nav-left,
+        .nav-right {
+            font-size: 9px;
+            color: white;
+            text-transform: uppercase;
+            letter-spacing: 0.4em;
+            font-weight: 200;
+            white-space: nowrap;
+            position: relative;
+            transition: var(--transition-fast);
+        }
+
+        .nav-left::after,
+        .nav-right::after {
+            content: '';
+            position: absolute;
+            bottom: -4px;
+            left: 0;
+            width: 0;
+            height: 1px;
+            background: var(--gold);
+            transition: width 0.4s ease;
+        }
+
+        .nav-left:hover::after,
+        .nav-right:hover::after {
+            width: 100%;
+        }
+
+        .nav-left:hover, .nav-right:hover {
+            color: var(--gold-light);
+            letter-spacing: 0.5em;
+        }
+
+        .nav-right {
+            opacity: 0.7;
+            letter-spacing: 0.1em;
+            text-align: right;
+        }
+
+        /* Hero Section - Fully Responsive with enhanced animations */
+        .hero {
+            min-height: 100vh;
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+            align-items: center;
+            text-align: center;
+            padding: 100px 16px 60px;
+            width: 100%;
+            position: relative;
+            overflow: hidden;
+        }
+
+        .hero::before {
+            content: '';
+            position: absolute;
+            top: -50%;
+            left: -50%;
+            width: 200%;
+            height: 200%;
+            background: radial-gradient(circle, rgba(197, 160, 89, 0.05) 0%, transparent 50%);
+            animation: rotate 60s linear infinite;
+            z-index: -1;
+        }
+
+        @keyframes rotate {
+            from { transform: rotate(0deg); }
+            to { transform: rotate(360deg); }
+        }
+
+        /* Extraction Animation - Enhanced */
+        .extraction-container {
+            position: relative;
+            height: min(280px, 45vw);
+            width: min(110px, 18vw);
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            margin-bottom: clamp(15px, 4vh, 30px);
+            transform: scale(1);
+            transform-origin: center;
+            filter: drop-shadow(0 0 20px var(--gold-glow));
+        }
+
+        .seed-shape {
+            width: min(16px, 3vw);
+            height: min(22px, 4vw);
+            background: #8D6E63;
+            border-radius: 50% 50% 40% 40%;
+            position: absolute;
+            top: min(10px, 2vh);
+            opacity: 0;
+            z-index: 2;
+            box-shadow: 0 0 15px rgba(197, 160, 89, 0.3);
+            animation: seedDrop 4s infinite cubic-bezier(0.45, 0.05, 0.55, 0.95);
+        }
+
+        .press-line {
+            width: min(35px, 6vw);
+            height: 1.5px;
+            background: linear-gradient(90deg, transparent, var(--gold), transparent);
+            position: absolute;
+            top: min(90px, 15vh);
+            z-index: 1;
+            animation: glowPulse 3s infinite ease-in-out;
+        }
+
+        .oil-drop {
+            width: min(9px, 1.8vw);
+            height: min(9px, 1.8vw);
+            background: radial-gradient(circle at 30% 30%, #fff5d0, var(--gold));
+            border-radius: 0 50% 50% 50%;
+            transform: rotate(45deg);
+            position: absolute;
+            top: min(95px, 16vh);
+            opacity: 0;
+            z-index: 2;
+            filter: drop-shadow(0 0 5px var(--gold));
+            animation: oilDrip 4s infinite cubic-bezier(0.45, 0.05, 0.55, 0.95);
+        }
+
+        .jar-outline {
+            width: min(55px, 9vw);
+            height: min(85px, 14vh);
+            border: 1px solid rgba(255, 255, 255, 0.15);
+            border-top: 1px solid rgba(255, 255, 255, 0.05);
+            border-radius: 2px 2px 18px 18px;
+            position: absolute;
+            bottom: min(20px, 3vh);
+            overflow: hidden;
+            background: linear-gradient(135deg, rgba(255, 255, 255, 0.05) 0%, rgba(255, 255, 255, 0) 100%);
+            box-shadow: inset 0 0 15px rgba(255, 255, 255, 0.05), 0 10px 20px -10px #000;
+        }
+
+        .filling-liquid {
+            position: absolute;
+            bottom: 0;
+            width: 100%;
+            background: linear-gradient(to top, var(--gold), #E4C68B);
+            height: 15%;
+            animation: fillGlow 8s infinite alternate ease-in-out;
+        }
+
+        @keyframes seedDrop {
+            0% { transform: translateY(0); opacity: 0; filter: blur(1px); }
+            8% { opacity: 1; filter: blur(0); }
+            30% { transform: translateY(100px); opacity: 1; }
+            35% { transform: translateY(100px) scale(1.3, 0.7); opacity: 0; filter: blur(2px); }
+            100% { transform: translateY(100px); opacity: 0; }
+        }
+
+        @keyframes oilDrip {
+            0%, 35% { transform: translateY(0) rotate(45deg) scale(0.9); opacity: 0; filter: blur(1px); }
+            45% { opacity: 1; transform: translateY(0) rotate(45deg) scale(1.3); filter: blur(0); }
+            75% { transform: translateY(140px) rotate(45deg) scale(1); opacity: 0.9; }
+            85%, 100% { transform: translateY(140px) rotate(45deg) scale(0.6); opacity: 0; filter: blur(2px); }
+        }
+
+        @keyframes fillGlow {
+            0% { height: 15%; filter: brightness(1); }
+            50% { height: 55%; filter: brightness(1.3); }
+            100% { height: 80%; filter: brightness(1); }
+        }
+
+        @keyframes glowPulse {
+            0% { opacity: 0.2; width: 30px; }
+            50% { opacity: 1; width: 45px; }
+            100% { opacity: 0.2; width: 30px; }
+        }
+
+        /* Typography - Fully Fluid with hover effects */
+        .hero-title {
+            font-size: clamp(1.8rem, 8vw, 4rem);
+            font-weight: 200;
+            letter-spacing: -0.02em;
+            margin: 20px 0 15px;
+            text-transform: uppercase;
+            line-height: 1.1;
+            word-break: break-word;
+            animation: fadeInUp 1.2s ease 0.3s both;
+        }
+
+        .hero-subtitle {
+            color: #737373;
+            display: inline-block;
+            transition: var(--transition-fast);
+        }
+
+        .hero-subtitle:hover {
+            color: var(--gold);
+            transform: scale(1.05);
+        }
+
+        .hero-description {
+            font-size: clamp(0.8rem, 2.5vw, 1rem);
+            color: #737373;
+            max-width: min(600px, 90%);
+            margin: 0 auto 40px;
+            line-height: 1.6;
+            padding: 0 10px;
+            animation: fadeInUp 1.2s ease 0.5s both;
+        }
+
+        @keyframes fadeInUp {
+            from {
+                opacity: 0;
+                transform: translateY(30px);
+            }
+            to {
+                opacity: 1;
+                transform: translateY(0);
+            }
+        }
+
+        /* Sections - Responsive Padding */
+        section {
+            padding: clamp(50px, 10vh, 100px) 16px;
+            position: relative;
+            width: 100%;
+        }
+
+        .section-title {
+            font-size: clamp(2rem, 6vw, 4rem);
+            font-weight: 200;
+            margin-bottom: clamp(20px, 4vh, 40px);
+            letter-spacing: -0.02em;
+            text-transform: uppercase;
+            line-height: 1.1;
+            word-break: break-word;
+            position: relative;
+            display: inline-block;
+        }
+
+        .section-title::after {
+            content: '';
+            position: absolute;
+            bottom: -10px;
+            left: 0;
+            width: 60px;
+            height: 1px;
+            background: var(--gold);
+            transition: width 0.6s ease;
+        }
+
+        .section-title:hover::after {
+            width: 100px;
+        }
+
+        .section-subtitle {
+            font-size: clamp(8px, 1.8vw, 10px);
+            color: #737373;
+            text-transform: uppercase;
+            letter-spacing: 0.4em;
+            margin-bottom: 20px;
+            display: block;
+            transition: var(--transition-fast);
+        }
+
+        .section-subtitle:hover {
+            color: var(--gold);
+            letter-spacing: 0.5em;
+        }
+
+        /* Legacy Section - Fully Responsive Grid with enhanced hover */
+        .legacy-container {
+            display: grid;
+            grid-template-columns: 1fr;
+            gap: clamp(30px, 6vh, 60px);
+            padding: clamp(40px, 8vh, 80px) 16px;
+            border-top: 1px solid rgba(255, 255, 255, 0.05);
+            max-width: 1280px;
+            margin: 0 auto;
+        }
+
+        .legacy-content h2 {
+            font-size: clamp(2rem, 6vw, 2.8rem);
+            font-weight: 200;
+            line-height: 1.1;
+            margin-bottom: 30px;
+            position: relative;
+        }
+
+        .legacy-content h2::before {
+            content: '';
+            position: absolute;
+            top: -20px;
+            left: 0;
+            width: 40px;
+            height: 2px;
+            background: var(--gold);
+        }
+
+        .legacy-intro {
+            font-size: clamp(0.85rem, 2.2vw, 1rem);
+            color: #737373;
+            max-width: min(400px, 100%);
+            margin-bottom: 40px;
+            line-height: 1.8;
+        }
+
+        .feature-item {
+            margin-bottom: 30px;
+            transform: translateX(0);
+            transition: var(--transition-medium);
+            padding: 5px;
+            border-radius: 4px;
+        }
+
+        .feature-item:hover {
+            transform: translateX(10px);
+            background: rgba(197, 160, 89, 0.05);
+            padding: 5px 5px 5px 15px;
+        }
+
+        .feature-title {
+            font-size: clamp(1rem, 3vw, 1.125rem);
+            font-weight: 300;
+            color: white;
+            display: flex;
+            align-items: center;
+            gap: 15px;
+            margin-bottom: 10px;
+            flex-wrap: wrap;
+        }
+
+        .feature-line {
+            width: 30px;
+            height: 1px;
+            background: var(--gold);
+            flex-shrink: 0;
+            transition: var(--transition-medium);
+        }
+
+        .feature-item:hover .feature-line {
+            width: 50px;
+            background: var(--gold-light);
+            box-shadow: 0 0 10px var(--gold);
+        }
+
+        .feature-description {
+            font-size: clamp(0.7rem, 1.8vw, 0.75rem);
+            color: #525252;
+            padding-left: clamp(0px, 2vw, 45px);
+            line-height: 1.6;
+            max-width: 100%;
+            transition: var(--transition-fast);
+        }
+
+        .feature-item:hover .feature-description {
+            color: #6a6a6a;
+        }
+
+        .quote-panel {
+            background: #080808;
+            border: 1px solid rgba(255, 255, 255, 0.05);
+            border-left: 4px solid var(--gold);
+            padding: clamp(25px, 5vh, 40px) clamp(20px, 4vw, 30px);
+            transition: var(--transition-bounce);
+            align-self: center;
+            width: 100%;
+            position: relative;
+            overflow: hidden;
+        }
+
+        .quote-panel::before {
+            content: '"';
+            position: absolute;
+            top: -20px;
+            right: 20px;
+            font-size: 150px;
+            color: rgba(197, 160, 89, 0.1);
+            font-family: serif;
+            pointer-events: none;
+        }
+
+        .quote-panel:hover {
+            border-color: var(--gold);
+            transform: translateY(-10px) scale(1.02);
+            box-shadow: var(--shadow-gold), var(--shadow-md);
+        }
+
+        .quote-text {
+            font-size: clamp(1.3rem, 4vw, 1.875rem);
+            font-weight: 200;
+            line-height: 1.3;
+            margin-bottom: 20px;
+            word-break: break-word;
+            position: relative;
+            z-index: 1;
+        }
+
+        .quote-author {
+            font-size: clamp(0.65rem, 1.6vw, 0.75rem);
+            color: #737373;
+            text-transform: uppercase;
+            letter-spacing: 0.3em;
+            transition: var(--transition-fast);
+        }
+
+        .quote-panel:hover .quote-author {
+            color: var(--gold);
+            letter-spacing: 0.4em;
+        }
+
+        /* Technology Section - Fully Responsive with card animations */
+        .technology {
+            background: #050505;
+            padding: clamp(50px, 10vh, 100px) 16px;
+            width: 100%;
+            position: relative;
+            overflow: hidden;
+        }
+
+        .technology::before {
+            content: '';
+            position: absolute;
+            top: 0;
+            left: 0;
+            right: 0;
+            height: 1px;
+            background: linear-gradient(90deg, transparent, var(--gold), transparent);
+            opacity: 0.3;
+        }
+
+        .tech-grid {
+            display: grid;
+            grid-template-columns: 1fr;
+            gap: 1px;
+            background: rgba(255, 255, 255, 0.05);
+            margin-top: 40px;
+            width: 100%;
+        }
+
+        .tech-item {
+            background: #000;
+            padding: clamp(25px, 5vh, 60px) clamp(20px, 4vw, 40px);
+            transition: var(--transition-medium);
+            position: relative;
+            overflow: hidden;
+            border: 1px solid transparent;
+        }
+
+        .tech-item::after {
+            content: '';
+            position: absolute;
+            bottom: 0;
+            left: 0;
+            width: 0;
+            height: 2px;
+            background: var(--gold);
+            transition: width 0.6s ease;
+        }
+
+        .tech-item:hover {
+            background: #080808;
+            border-color: rgba(197, 160, 89, 0.2);
+            transform: scale(1.02) translateY(-5px);
+            z-index: 10;
+            box-shadow: var(--shadow-gold);
+        }
+
+        .tech-item:hover::after {
+            width: 100%;
+        }
+
+        .tech-title {
+            font-size: clamp(0.65rem, 1.8vw, 0.75rem);
+            color: var(--gold);
+            text-transform: uppercase;
+            letter-spacing: 0.2em;
+            margin-bottom: 20px;
+            font-weight: 500;
+            transition: var(--transition-fast);
+        }
+
+        .tech-item:hover .tech-title {
+            letter-spacing: 0.25em;
+            color: var(--gold-light);
+        }
+
+        .tech-description {
+            font-size: clamp(0.65rem, 1.8vw, 0.75rem);
+            color: #737373;
+            line-height: 1.6;
+            transition: var(--transition-fast);
+        }
+
+        .tech-item:hover .tech-description {
+            color: #8a8a8a;
+        }
+
+        .line-draw {
+            height: 1px;
+            background: rgba(255, 255, 255, 0.1);
+            width: 0;
+            margin-top: 20px;
+            transition: width 2.5s ease-out;
+        }
+
+        /* Digital Map Section - Fully Responsive with enhanced cards */
+        .digital-map {
+            padding: clamp(50px, 10vh, 100px) 16px;
+            max-width: 1200px;
+            margin: 0 auto;
+            width: 100%;
+        }
+
+        .map-items {
+            display: flex;
+            flex-direction: column;
+            gap: 8px;
+            width: 100%;
+        }
+
+        .map-item {
+            background: #080808;
+            border: 1px solid rgba(255, 255, 255, 0.05);
+            padding: clamp(20px, 4vh, 40px);
+            display: flex;
+            flex-direction: column;
+            justify-content: space-between;
+            align-items: flex-start;
+            gap: 15px;
+            transition: var(--transition-bounce);
+            width: 100%;
+            position: relative;
+            overflow: hidden;
+            border-radius: 0;
+        }
+
+        .map-item::before {
+            content: '';
+            position: absolute;
+            top: 0;
+            left: 0;
+            width: 4px;
+            height: 0;
+            background: var(--gold);
+            transition: height 0.6s ease;
+        }
+
+        .map-item:hover {
+            border-color: var(--gold);
+            transform: translateY(-8px) translateX(5px);
+            box-shadow: var(--shadow-gold), var(--shadow-md);
+        }
+
+        .map-item:hover::before {
+            height: 100%;
+        }
+
+        .map-item-title {
+            font-size: clamp(1rem, 3.5vw, 1.25rem);
+            font-weight: 300;
+            color: white;
+            transition: var(--transition-fast);
+        }
+
+        .map-item:hover .map-item-title {
+            color: var(--gold-light);
+            transform: translateX(5px);
+        }
+
+        .map-item-description {
+            font-size: clamp(8px, 2vw, 10px);
+            color: #525252;
+            text-transform: uppercase;
+            letter-spacing: 0.1em;
+            line-height: 1.5;
+            margin-top: 8px;
+            transition: var(--transition-fast);
+        }
+
+        .map-item:hover .map-item-description {
+            color: #6a6a6a;
+        }
+
+        .map-tag {
+            font-size: clamp(8px, 2vw, 10px);
+            color: var(--gold);
+            text-transform: uppercase;
+            letter-spacing: 0.1em;
+            font-weight: 500;
+            align-self: flex-end;
+            margin-top: 10px;
+            transition: var(--transition-fast);
+            position: relative;
+        }
+
+        .map-item:hover .map-tag {
+            color: var(--gold-light);
+            letter-spacing: 0.15em;
+            transform: scale(1.05);
+        }
+
+        /* Roadmap Section - Fully Responsive with timeline animations */
+        .roadmap {
+            background: #0a0a0a;
+            padding: clamp(50px, 10vh, 100px) 16px;
+            border-top: 1px solid rgba(255, 255, 255, 0.05);
+            border-bottom: 1px solid rgba(255, 255, 255, 0.05);
+            width: 100%;
+            position: relative;
+        }
+
+        .roadmap::before {
+            content: '';
+            position: absolute;
+            top: 0;
+            left: 50%;
+            transform: translateX(-50%);
+            width: 1px;
+            height: 100%;
+            background: linear-gradient(to bottom, transparent, var(--gold), transparent);
+            opacity: 0.1;
+            pointer-events: none;
+        }
+
+        .roadmap-container {
+            display: grid;
+            grid-template-columns: 1fr;
+            gap: clamp(30px, 6vh, 60px);
+            max-width: 1200px;
+            margin: 0 auto;
+            width: 100%;
+        }
+
+        .roadmap-timeline {
+            padding-left: 30px;
+            border-left: 1px solid rgba(255, 255, 255, 0.1);
+            position: relative;
+        }
+
+        .timeline-item {
+            position: relative;
+            margin-bottom: 40px;
+            transition: var(--transition-medium);
+            padding: 10px;
+            border-radius: 4px;
+        }
+
+        .timeline-item:hover {
+            background: rgba(197, 160, 89, 0.05);
+            transform: translateX(10px);
+        }
+
+        .timeline-dot {
+            position: absolute;
+            left: -36px;
+            top: 5px;
+            width: 8px;
+            height: 8px;
+            border-radius: 50%;
+            background: var(--gold);
+            transition: var(--transition-bounce);
+            box-shadow: 0 0 0 2px rgba(197, 160, 89, 0.3);
+        }
+
+        .timeline-item:hover .timeline-dot {
+            transform: scale(1.8);
+            background: var(--gold-light);
+            box-shadow: 0 0 10px var(--gold);
+        }
+
+        .timeline-dot.inactive {
+            background: rgba(255, 255, 255, 0.2);
+            box-shadow: none;
+        }
+
+        .timeline-title {
+            font-size: clamp(0.75rem, 2.2vw, 0.875rem);
+            color: white;
+            text-transform: uppercase;
+            letter-spacing: 0.1em;
+            margin-bottom: 10px;
+            font-weight: 300;
+            transition: var(--transition-fast);
+        }
+
+        .timeline-item:hover .timeline-title {
+            color: var(--gold);
+        }
+
+        .timeline-tag {
+            font-size: clamp(7px, 1.8vw, 9px);
+            color: var(--gold);
+            text-transform: uppercase;
+            margin-bottom: 8px;
+            font-weight: 500;
+            transition: var(--transition-fast);
+        }
+
+        .timeline-description {
+            font-size: clamp(0.65rem, 1.8vw, 0.75rem);
+            color: #525252;
+            line-height: 1.6;
+            transition: var(--transition-fast);
+        }
+
+        .timeline-item:hover .timeline-description {
+            color: #6a6a6a;
+        }
+
+        .investment-panel {
+            background: #080808;
+            border: 1px solid rgba(255, 255, 255, 0.05);
+            padding: clamp(25px, 5vh, 50px) clamp(20px, 4vw, 40px);
+            position: sticky;
+            top: 100px;
+            align-self: start;
+            width: 100%;
+            transition: var(--transition-medium);
+            border-radius: 8px;
+        }
+
+        .investment-panel:hover {
+            border-color: rgba(197, 160, 89, 0.3);
+            box-shadow: var(--shadow-gold);
+            transform: translateY(-5px);
+        }
+
+        .investment-amount {
+            font-size: clamp(1.2rem, 4vw, 1.5rem);
+            color: white;
+            font-weight: 300;
+            margin: 30px 0 40px;
+            word-break: break-word;
+            transition: var(--transition-fast);
+            display: inline-block;
+        }
+
+        .investment-amount:hover {
+            color: var(--gold);
+            transform: scale(1.05);
+            transform-origin: left;
+        }
+
+        .cost-breakdown {
+            display: flex;
+            flex-direction: column;
+            gap: 20px;
+            margin-bottom: 40px;
+            width: 100%;
+        }
+
+        .cost-item {
+            display: flex;
+            justify-content: space-between;
+            padding-bottom: 15px;
+            border-bottom: 1px solid rgba(255, 255, 255, 0.05);
+            font-size: clamp(8px, 2vw, 10px);
+            text-transform: uppercase;
+            letter-spacing: 0.1em;
+            gap: 10px;
+            flex-wrap: wrap;
+            transition: var(--transition-fast);
+        }
+
+        .cost-item:hover {
+            border-bottom-color: var(--gold);
+            transform: translateX(5px);
+        }
+
+        .cost-label {
+            color: #737373;
+            transition: var(--transition-fast);
+        }
+
+        .cost-item:hover .cost-label {
+            color: #a0a0a0;
+        }
+
+        .cost-value {
+            color: white;
+            transition: var(--transition-fast);
+        }
+
+        .cost-item:hover .cost-value {
+            color: var(--gold);
+            transform: scale(1.1);
+        }
+
+        .milestone-title {
+            font-size: clamp(7px, 1.8vw, 9px);
+            color: var(--gold);
+            text-transform: uppercase;
+            letter-spacing: 0.3em;
+            margin-bottom: 20px;
+            font-weight: 500;
+            transition: var(--transition-fast);
+        }
+
+        .milestone-title:hover {
+            letter-spacing: 0.4em;
+            color: var(--gold-light);
+        }
+
+        .milestone-item {
+            display: flex;
+            justify-content: space-between;
+            margin-bottom: 15px;
+            font-size: clamp(8px, 2vw, 10px);
+            gap: 10px;
+            flex-wrap: wrap;
+            transition: var(--transition-fast);
+            padding: 5px;
+            border-radius: 4px;
+        }
+
+        .milestone-item:hover {
+            background: rgba(197, 160, 89, 0.1);
+            transform: translateX(5px);
+        }
+
+        .milestone-label {
+            color: rgba(255, 255, 255, 0.8);
+            transition: var(--transition-fast);
+        }
+
+        .milestone-item:hover .milestone-label {
+            color: white;
+        }
+
+        .terms-box {
+            background: rgba(255, 255, 255, 0.05);
+            border: 1px solid rgba(255, 255, 255, 0.1);
+            padding: 20px;
+            border-radius: 4px;
+            margin-top: 30px;
+            width: 100%;
+            transition: var(--transition-medium);
+        }
+
+        .terms-box:hover {
+            border-color: var(--gold);
+            background: rgba(197, 160, 89, 0.05);
+            transform: scale(1.02);
+        }
+
+        .terms-text {
+            color: white;
+            font-size: clamp(9px, 2.2vw, 11px);
+            line-height: 1.6;
+            text-transform: none;
+            word-break: break-word;
+            transition: var(--transition-fast);
+        }
+
+        .terms-text:hover {
+            color: var(--gold-light);
+            transform: translateX(5px);
+        }
+
+        .terms-text::first-letter {
+            text-transform: uppercase;
+        }
+
+        /* Footer - Fully Responsive with hover effects */
+        footer {
+            padding: clamp(40px, 8vh, 70px) 16px clamp(30px, 5vh, 50px);
+            text-align: center;
+            border-top: 1px solid rgba(255, 255, 255, 0.05);
+            background: #050505;
+            width: 100%;
+            position: relative;
+        }
+
+        .footer-title {
+            font-size: clamp(0.7rem, 2.5vw, 0.9rem);
+            font-weight: 200;
+            color: white;
+            text-transform: uppercase;
+            letter-spacing: 0.5em;
+            margin-bottom: 30px;
+            opacity: 0.9;
+            transition: var(--transition-fast);
+            display: inline-block;
+        }
+
+        .footer-title:hover {
+            letter-spacing: 0.8em;
+            color: var(--gold);
+        }
+
+        .footer-links {
+            display: flex;
+            flex-direction: column;
+            gap: 20px;
+            margin-bottom: 40px;
+            font-size: clamp(9px, 2.2vw, 11px);
+            text-transform: uppercase;
+            letter-spacing: 0.15em;
+        }
+
+        .footer-link {
+            color: #a0a0a0;
+            transition: var(--transition-fast);
+            border-bottom: 1px solid transparent;
+            padding-bottom: 4px;
+            display: inline-block;
+        }
+
+        .footer-link:hover {
+            color: var(--gold);
+            border-bottom-color: var(--gold);
+            transform: scale(1.1);
+            letter-spacing: 0.2em;
+        }
+
+        .footer-copyright {
+            font-size: clamp(6px, 1.8vw, 8px);
+            color: #404040;
+            text-transform: uppercase;
+            letter-spacing: 0.25em;
+            margin-top: 20px;
+            transition: var(--transition-fast);
+        }
+
+        .footer-copyright:hover {
+            color: #606060;
+            letter-spacing: 0.3em;
+        }
+
+        /* Animations */
+        .reveal {
+            opacity: 0;
+            transform: translateY(30px);
+            transition: opacity 1s ease, transform 1s ease;
+        }
+
+        .reveal.active {
+            opacity: 1;
+            transform: translateY(0);
+        }
+
+        /* Animation Keyframes - enhanced */
+        @keyframes seedDrop {
+            0% { transform: translateY(0); opacity: 0; }
+            10% { opacity: 1; }
+            30% { transform: translateY(100px) scale(1); opacity: 1; }
+            35% { transform: translateY(100px) scale(1.3, 0.7); opacity: 0; }
+            100% { transform: translateY(100px); opacity: 0; }
+        }
+
+        @keyframes oilDrip {
+            0%, 35% { transform: translateY(0) rotate(45deg); opacity: 0; }
+            45% { opacity: 1; }
+            75% { transform: translateY(140px) rotate(45deg); opacity: 1; }
+            85%, 100% { transform: translateY(140px) rotate(45deg); opacity: 0; }
+        }
+
+        @keyframes fillLevel {
+            0% { height: 15%; }
+            50% { height: 50%; }
+            100% { height: 80%; }
+        }
+
+        /* Responsive Breakpoints - Fine-tuned */
+        @media (min-width: 640px) {
+            .container { padding: 0 24px; }
+            nav { padding: 18px 30px; }
+            .nav-left, .nav-right { font-size: 10px; letter-spacing: 0.6em; }
+            .footer-links { flex-direction: row; justify-content: center; gap: 40px; }
+        }
+
+        @media (min-width: 768px) {
+            nav { padding: 20px 40px; }
+            .nav-left, .nav-right { font-size: 11px; letter-spacing: 0.8em; }
+            .legacy-container { grid-template-columns: 1fr 1fr; gap: 60px; }
+            .tech-grid { grid-template-columns: repeat(2, 1fr); }
+            .roadmap-container { grid-template-columns: 1fr 1fr; gap: 40px; }
+            .map-item { flex-direction: row; align-items: center; gap: 30px; }
+            .map-tag { margin-top: 0; }
+        }
+
+        @media (min-width: 1024px) {
+            .container { padding: 0 40px; }
+            .tech-grid { grid-template-columns: repeat(3, 1fr); }
+            .footer-links { gap: 60px; }
+        }
+
+        @media (min-width: 1280px) {
+            .container { padding: 0 60px; }
+            nav { padding: 25px 60px; }
+        }
+
+        /* Landscape orientation fixes */
+        @media (max-height: 600px) and (orientation: landscape) {
+            .hero { min-height: auto; padding: 120px 16px 80px; }
+            .extraction-container { height: 200px; width: 80px; }
+            .seed-shape { top: 5px; }
+            .press-line { top: 70px; }
+            .oil-drop { top: 75px; }
+            .jar-outline { bottom: 10px; }
+        }
+
+        /* Small phone optimization */
+        @media (max-width: 380px) {
+            .hero-title { font-size: 1.6rem; }
+            .section-title { font-size: 1.8rem; }
+            .feature-title { font-size: 0.9rem; }
+            .map-item-title { font-size: 0.9rem; }
+            .nav-left, .nav-right { letter-spacing: 0.2em; }
+        }
+
+        /* Utilities - enhanced */
+        .text-gold { color: var(--gold); }
+        .font-medium { font-weight: 500; }
+        .uppercase { text-transform: uppercase; }
+        .tracking-widest { letter-spacing: 0.1em; }
+        .transition { transition: all 0.3s ease; }
+        .border-white-5 { border-color: rgba(255, 255, 255, 0.05); }
+
+        /* Custom scrollbar */
+        ::-webkit-scrollbar {
+            width: 8px;
+        }
+
+        ::-webkit-scrollbar-track {
+            background: var(--bg);
+        }
+
+        ::-webkit-scrollbar-thumb {
+            background: var(--gold);
+            border-radius: 4px;
+        }
+
+        ::-webkit-scrollbar-thumb:hover {
+            background: var(--gold-light);
+        }
+
+        /* Loading animation */
+        .loading-spinner {
+            display: none;
+        }
+    </style>
+</head>
+
+<body>
+    <!-- Navigation -->
+    <nav>
+        <div class="nav-left">Sigma Code</div>
+        <div class="nav-right">Project: Shree Ram Oil Industries</div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section class="hero">
+        <div class="extraction-container reveal">
+            <div class="seed-shape"></div>
+            <div class="press-line"></div>
+            <div class="oil-drop"></div>
+            <div class="jar-outline">
+                <div class="filling-liquid"></div>
+            </div>
+        </div>
+
+        <h1 class="hero-title reveal">
+            Shree Ram <span class="hero-subtitle">Oil Industries</span>
+        </h1>
+
+        <p class="hero-description reveal">
+           A modern digital presence for Shree Ram Oil Industries, showcasing years of trusted manufacturing experience in a simple and effective way.
+        </p>
+    </section>
+
+    <!-- Legacy Section -->
+    <section class="legacy-container">
+        <div class="legacy-content reveal">
+            <span class="section-subtitle">Legacy & Quality</span>
+            <h2>From the Soil <br>to the Sanctuary.</h2>
+            <p class="legacy-intro">Our digital strategy centers on three non-negotiable pillars that define Shree Ram's market dominance.</p>
+
+            <div class="feature-item">
+                <h4 class="feature-title">
+                    <span class="feature-line"></span> 100% Organic Purity
+                </h4>
+                <p class="feature-description">Mechanical extraction at controlled temperatures to ensure that every
+                    molecule of nutrition remains intact. No chemical refining, just nature.</p>
+            </div>
+
+            <div class="feature-item">
+                <h4 class="feature-title">
+                    <span class="feature-line"></span> Farmer-Centric Sourcing
+                </h4>
+                <p class="feature-description">Eliminating middlemen. We work directly with Gujarat's groundnut farmers,
+                    ensuring the freshest crop reaches our facility within hours of harvest.</p>
+            </div>
+
+            <div class="feature-item">
+                <h4 class="feature-title">
+                    <span class="feature-line"></span> No chemical uses
+                </h4>
+                <p class="feature-description">We source groundnuts directly from Gujarat's farmers and process them
+                    without using any chemicals, ensuring pure and natural oil from harvest to production.</p>
+            </div>
+
+            <div class="feature-item">
+                <h4 class="feature-title">
+                    <span class="feature-line"></span> Pharmaceutical Hygiene
+                </h4>
+                <p class="feature-description">A touch-free environment where human contact is eliminated from the
+                    crushing stage to the final vacuum sealing of the jar.</p>
+            </div>
+        </div>
+
+        <div class="quote-panel reveal">
+            <h3 class="quote-text">"Purity isn't a goal; <br><span class="text-gold">it's years habit.</span>"</h3>
+            <p class="quote-author">— The Shree Ram Legacy</p>
+        </div>
+    </section>
+
+    <!-- Technology Section -->
+    <section class="technology">
+        <div class="container">
+            <div class="reveal">
+                <h2 class="section-title">Technology with Creative Design</h2>
+                <span class="section-subtitle">What Sigma Code Engineers for you</span>
+                <div class="line-draw" id="line1"></div>
+            </div>
+
+            <div class="tech-grid">
+                <div class="tech-item reveal">
+                    <h3 class="tech-title">Premium And Professional Design</h3>
+                    <p class="tech-description">We utilize a "Silent Luxury" aesthetic. High contrast, generous white
+                        space, and minimal typography that position Shree Ram as a premium leader.</p>
+                </div>
+
+                <div class="tech-item reveal">
+                    <h3 class="tech-title">SEO Optimization</h3>
+                    <p class="tech-description">Semantic HTML5 architecture designed for Google's crawlers. We target
+                        high-intent keywords to drive organic wholesale leads.</p>
+                </div>
+
+                <div class="tech-item reveal">
+                    <h3 class="tech-title">Hyper-Performance</h3>
+                    <p class="tech-description">Compressed assets and clean Javascript. Your site will achieve a 95+
+                        score on Google PageSpeed Insights, ensuring zero bounce rate.</p>
+                </div>
+
+                <div class="tech-item reveal">
+                    <h3 class="tech-title">Responsive For All Devices</h3>
+                    <p class="tech-description">Fluid layouts that adapt perfectly. From 4K office monitors to budget
+                        Android devices, the experience remains consistent.</p>
+                </div>
+
+                <div class="tech-item reveal">
+                    <h3 class="tech-title">Smooth Animations</h3>
+                    <p class="tech-description">Carefully designed animations that enhance user experience, guide
+                        attention, and create a polished, premium feel across the website.</p>
+                </div>
+
+                <div class="tech-item reveal">
+                    <h3 class="tech-title">Smooth Interactions</h3>
+                    <p class="tech-description">Refined interactions that feel natural and responsive, creating a
+                        seamless experience across the entire website.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Digital Map Section - UPDATED with Animated Static and Custom E-commerce pages -->
+    <section class="digital-map">
+        <h2 class="section-title reveal">The Digital Map.</h2>
+
+        <div class="map-items">
+            <!-- Animated Static Website - Page List -->
+            <div class="map-item reveal">
+                <div>
+                    <h4 class="map-item-title"> ANIMATED STATIC WEBSITE</h4>
+                    <p class="map-item-description" style="text-transform:none; line-height:1.7;">
+                        → Home (Hero, brand story, CTA)<br>
+                        → About Us (legacy, mission, certifications)<br>
+                        → Owner's Note / Heritage timeline<br>
+                        → Products showcase (catalog style)<br>
+                        → Contact (form, map, WhatsApp integration)<br>
+                        → Footer with facility visuals & social
+                    </p>
+                </div>
+                <span class="map-tag">STATIC + ADMIN + WHATSAPP</span>
+            </div>
+
+            <!-- Custom E-commerce Website - Page List -->
+            <div class="map-item reveal">
+                <div>
+                    <h4 class="map-item-title"> CUSTOM E-COMMERCE WEBSITE</h4>
+                    <p class="map-item-description" style="text-transform:none; line-height:1.7;">
+                        → Homepage (featured products, offers)<br>
+                        → Shop / Product grid (with filters)<br>
+                        → Single product page (details, variants, add to cart)<br>
+                        → Shopping cart & checkout<br>
+                        → User account / login / register<br>
+                        → Order / history<br>
+                        → About / Contact / Owner pages<br>
+                        → Admin panel to manage products & orders
+                    </p>
+                </div>
+                <span class="map-tag">FULL E-COMMERCE</span>
+            </div>
+
+            <!-- original generic items can stay as additional value props but we replace some -->
+            <div class="map-item reveal">
+                <div>
+                    <h4 class="map-item-title">01. HERO SECTION</h4>
+                    <p class="map-item-description">The hero section clearly tells your brand story at first glance and
+                        guides visitors with strong call-to-action buttons, helping them understand and act quickly.</p>
+                </div>
+                <span class="map-tag">MAIN</span>
+            </div>
+
+            <div class="map-item reveal">
+                <div>
+                    <h4 class="map-item-title">02. ABOUT US SECTION</h4>
+                    <p class="map-item-description">Showcases the company's leadership values, long-term vision, and
+                        recognized certifications that build trust and credibility.</p>
+                </div>
+                <span class="map-tag">TRUST</span>
+            </div>
+
+            <div class="map-item reveal">
+                <div>
+                    <h4 class="map-item-title">03. OWNER SECTION</h4>
+                    <p class="map-item-description">A visual timeline that showcases the owner’s journey, key milestones, and the experience built over years.</p>
+                </div>
+                <span class="map-tag">HERITAGE</span>
+            </div>
+
+            <div class="map-item reveal">
+                <div>
+                    <h4 class="map-item-title">04. PRODUCTS SECTION</h4>
+                    <p class="map-item-description">High-quality, well-structured visuals that present products clearly,
+                        highlight key details, and make browsing simple and engaging.</p>
+                </div>
+                <span class="map-tag">PRODUCT</span>
+            </div>
+
+            <div class="map-item reveal">
+                <div>
+                    <h4 class="map-item-title">05. CONTACT US SECTION</h4>
+                    <p class="map-item-description">Well-structured inquiry forms and direct WhatsApp access make it
+                        easy for users to ask questions and receive faster responses.</p>
+                </div>
+                <span class="map-tag">CONVERSION</span>
+            </div>
+
+            <div class="map-item reveal">
+                <div>
+                    <h4 class="map-item-title">06. FOOTER SECTION</h4>
+                    <p class="map-item-description">Building trust through real facility visuals, highlighting cleanliness, safety, and operational quality.</p>
+                </div>
+                <span class="map-tag">OTHER</span>
+            </div>
+        </div>
+    </section>
+
+    <!-- Roadmap Section - with all pricing combos -->
+    <section class="roadmap">
+        <div class="roadmap-container">
+            <div class="roadmap-timeline reveal">
+                <h2 class="section-title">Phase-Wise Roadmap.</h2>
+
+                <div class="timeline-item">
+                    <div class="timeline-dot"></div>
+                    <h4 class="timeline-title">Phase I: Discovery & Logic</h4>
+                    <p class="timeline-tag">Advance Payment Required</p>
+                    <p class="timeline-description">Duration: 05 Days. Content gathering and SEO research.</p>
+                </div>
+
+                <div class="timeline-item">
+                    <div class="timeline-dot inactive"></div>
+                    <h4 class="timeline-title">Phase II: Design & Prototype</h4>
+                    <p class="timeline-description">Duration: 10 Days. UI/UX and brand voice alignment.</p>
+                </div>
+
+                <div class="timeline-item">
+                    <div class="timeline-dot inactive"></div>
+                    <h4 class="timeline-title">Phase III: Engineering & Animation</h4>
+                    <p class="timeline-description">Duration: 5 Days. Clean code and optimization.</p>
+                </div>
+
+                <div class="timeline-item">
+                    <div class="timeline-dot inactive"></div>
+                    <h4 class="timeline-title">Phase IV: Optimization & Launch</h4>
+                    <p class="timeline-description">Duration: 10 Days. Speed optimization, SEO checks, testing, and
+                        deployment readiness.</p>
+                </div>
+            </div>
+
+           <div class="investment-panel reveal">
+    <h2 class="section-title">Investment.</h2>
+    
+    <!-- standalone prices -->
+    <div class="investment-amount" style="margin-bottom:10px;">Custom E-commerce : ₹40,000</div>
+    <div class="investment-amount" style="margin-bottom:10px; font-size:1.3rem;">Shopify : ₹25,000 <span style="font-size: clamp(8px, 2vw, 10px); color: #737373;">(The Shopify subscription will be the client’s responsibility.)</span></div>
+    <div class="investment-amount" style="margin-bottom:30px; font-size:1.3rem;">Animated Static + Admin + WhatsApp : ₹17,000</div>
+    
+    <!-- base cost breakdown adjusted to new website prices (illustrative split) -->
+    <div class="cost-breakdown">
+        <div class="cost-item">
+            <span class="cost-label">Planning & Strategy</span>
+            <span class="cost-value">₹3,000</span>
+        </div>
+        <div class="cost-item">
+            <span class="cost-label">UI / UX Design</span>
+            <span class="cost-value">₹5,000</span>
+        </div>
+        <div class="cost-item">
+            <span class="cost-label">Development & Animation</span>
+            <span class="cost-value">₹5,000</span>
+        </div>
+        <div class="cost-item">
+            <span class="cost-label">SEO, Testing & Deployment</span>
+            <span class="cost-value">₹4,000</span>
+        </div>
+    </div>
+
+    <!-- MARKETING PLANS -->
+    <div style="background: rgba(197, 160, 89, 0.1); border: 1px dashed var(--gold); padding: clamp(15px, 3vh, 20px); border-radius: 4px; margin: 20px 0;">
+        <h4 class="milestone-title" style="margin-bottom: 15px; color: var(--gold);">Digital Marketing Plans</h4>
+        <div style="display: flex; flex-direction: column; gap: 12px; font-size: clamp(8px, 2vw, 10px); color: #ccc;">
+            <div style="display: flex; justify-content: space-between; border-bottom: 1px solid rgba(255,255,255,0.05); padding-bottom: 8px; gap: 10px; flex-wrap: wrap;">
+                <span style="color:white;">Basic Plan</span>
+                <span style="color: var(--gold);">₹7,000</span>
+            </div>
+            <div style="display: flex; justify-content: space-between; border-bottom: 1px solid rgba(255,255,255,0.05); padding-bottom: 8px; gap: 10px; flex-wrap: wrap;">
+                <span style="color:white;">Standard Plan</span>
+                <span style="color: var(--gold);">₹10,000</span>
+            </div>
+            <div style="display: flex; justify-content: space-between; gap: 10px; flex-wrap: wrap;">
+                <span style="color:white;">Premium Plan</span>
+                <span style="color: var(--gold);">₹15,000</span>
+            </div>
+        </div>
+        <p style="font-size: clamp(8px, 2vw, 10px); color: #737373; margin-top: 12px;">*Combine any website + any marketing plan → 10% off total</p>
+    </div>
+
+    <!-- COMBINED PACKAGES WITH FINAL PRICE (WEBSITE + EACH MARKETING PLAN) -->
+    <div style="margin: 30px 0;">
+        <h4 class="milestone-title" style="color:var(--gold);">✨ Combo Offers (Final Price after 10% discount)</h4>
+        
+        <!-- Static + Marketing combos -->
+        <div style="margin-top: 20px; background: #0d0d0d; padding: 15px; border-radius: 6px;">
+            <p style="color:white; font-weight:300; margin-bottom:10px;"> Animated Static (₹17,000) +</p>
+            <div style="display: flex; justify-content: space-between; font-size:13px; color:#aaa; padding:4px 0;"><span>Basic (7k)</span> <span style="color:white;">₹21,600 <span style="color:#737373; font-size:10px;">(was ₹24,000)</span></span></div>
+            <div style="display: flex; justify-content: space-between; font-size:13px; color:#aaa; padding:4px 0;"><span>Standard (10k)</span> <span style="color:white;">₹24,300 <span style="color:#737373; font-size:10px;">(was ₹27,000)</span></span></div>
+            <div style="display: flex; justify-content: space-between; font-size:13px; color:#aaa; padding:4px 0;"><span>Premium (15k)</span> <span style="color:white;">₹28,800 <span style="color:#737373; font-size:10px;">(was ₹32,000)</span></span></div>
+        </div>
+
+        <!-- Custom E-commerce + Marketing combos -->
+        <div style="margin-top: 20px; background: #0d0d0d; padding: 15px; border-radius: 6px;">
+            <p style="color:white; font-weight:300; margin-bottom:10px;"> Custom E-commerce (₹40,000) +</p>
+            <div style="display: flex; justify-content: space-between; font-size:13px; color:#aaa; padding:4px 0;"><span>Basic (7k)</span> <span style="color:white;">₹42,300 <span style="color:#737373; font-size:10px;">(was ₹47,000)</span></span></div>
+            <div style="display: flex; justify-content: space-between; font-size:13px; color:#aaa; padding:4px 0;"><span>Standard (10k)</span> <span style="color:white;">₹45,000 <span style="color:#737373; font-size:10px;">(was ₹50,000)</span></span></div>
+            <div style="display: flex; justify-content: space-between; font-size:13px; color:#aaa; padding:4px 0;"><span>Premium (15k)</span> <span style="color:white;">₹49,500 <span style="color:#737373; font-size:10px;">(was ₹55,000)</span></span></div>
+        </div>
+
+        <!-- Shopify + Marketing combos (Shopify stays) -->
+        <div style="margin-top: 20px; background: #0d0d0d; padding: 15px; border-radius: 6px;">
+            <p style="color:white; font-weight:300; margin-bottom:10px;"> Shopify (₹25,000) +</p>
+            <div style="display: flex; justify-content: space-between; font-size:13px; color:#aaa; padding:4px 0;"><span>Basic (7k)</span> <span style="color:white;">₹28,800 <span style="color:#737373; font-size:10px;">(was ₹32,000)</span></span></div>
+            <div style="display: flex; justify-content: space-between; font-size:13px; color:#aaa; padding:4px 0;"><span>Standard (10k)</span> <span style="color:white;">₹31,500 <span style="color:#737373; font-size:10px;">(was ₹35,000)</span></span></div>
+            <div style="display: flex; justify-content: space-between; font-size:13px; color:#aaa; padding:4px 0;"><span>Premium (15k)</span> <span style="color:white;">₹36,000 <span style="color:#737373; font-size:10px;">(was ₹40,000)</span></span></div>
+        </div>
+    </div>
+
+    <!-- Milestones for static+admin+whatsapp as example -->
+    <div class="milestone-section">
+        <h4 class="milestone-title">Milestones (Animated Static + Admin + WhatsApp)</h4>
+        <div class="milestone-item">
+            <span class="milestone-label">Token Advance</span>
+            <span class="cost-value">₹7,000</span>
+        </div>
+        <div class="milestone-item">
+            <span class="milestone-label">Handover</span>
+            <span class="cost-value">₹10,000</span>
+        </div>
+    </div>
+
+    <div class="terms-box">
+        <h4 class="milestone-title">Terms & Conditions</h4>
+        <p class="terms-text" style="color: #737373; margin-bottom: 8px;">* Custom e-commerce website: ₹40,000 final.</p>
+        <p class="terms-text" style="color: #737373; margin-bottom: 8px;">* Shopify: ₹25,000 + subscription client upar.</p>
+        <p class="terms-text" style="color: #737373; margin-bottom: 8px;">* Animated static + WhatsApp integration + admin panel: ₹17,000 final.</p>
+        <p class="terms-text" style="color: #737373; margin-bottom: 8px;">* Domain and hosting costs will be paid by the client. Sigma Code will take care of technical setup.</p>
+        <p class="terms-text" style="color: #737373;">* 10% discount applicable when any marketing plan (Basic/Standard/Premium) is selected with a website package — final combo prices shown above.</p>
+    </div>
+</div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer>
+        <h2 class="footer-title">Sigma Code</h2>
+
+        <div class="footer-links">
+            <a href="tel:9023992728" class="footer-link transition">+91 90239 92728</a>
+            <a href="mailto:sigmacode.design@gmail.com" class="footer-link transition">sigmacode.design@gmail.com</a>
+        </div>
+
+        <p class="footer-copyright">Crafted for Shree Ram Oil Industries • 2026</p>
+    </footer>
+
+    <script>
+        document.addEventListener('DOMContentLoaded', function () {
+            // Initialize extraction animation
+            const seed = document.querySelector('.seed-shape');
+            const oilDrop = document.querySelector('.oil-drop');
+            const fillingLiquid = document.querySelector('.filling-liquid');
+
+            seed.style.animation = 'seedDrop 4s infinite cubic-bezier(0.45, 0.05, 0.55, 0.95)';
+            oilDrop.style.animation = 'oilDrip 4s infinite cubic-bezier(0.45, 0.05, 0.55, 0.95)';
+            fillingLiquid.style.animation = 'fillLevel 8s infinite alternate ease-in-out';
+
+            // Initial reveal animation on load
+            const reveals = document.querySelectorAll('.reveal');
+            reveals.forEach((el, index) => {
+                setTimeout(() => {
+                    el.classList.add('active');
+                }, index * 100);
+            });
+
+            // Scroll reveal functionality
+            function checkReveal() {
+                reveals.forEach(el => {
+                    const windowHeight = window.innerHeight;
+                    const elementTop = el.getBoundingClientRect().top;
+                    const elementVisible = 150;
+
+                    if (elementTop < windowHeight - elementVisible) {
+                        el.classList.add('active');
+                    }
+                });
+
+                // Line animation
+                const line1 = document.getElementById('line1');
+                if (line1) {
+                    const lineTop = line1.getBoundingClientRect().top;
+                    const lineVisible = window.innerHeight * 0.2;
+
+                    if (lineTop < window.innerHeight - lineVisible) {
+                        line1.style.width = '100%';
+                        line1.style.transition = 'width 2.5s ease-out';
+                    }
+                }
+            }
+
+            // Check on scroll and load
+            window.addEventListener('scroll', checkReveal);
+            window.addEventListener('load', checkReveal);
+            checkReveal(); // Initial check
+
+            // Smooth scroll for anchor links
+            document.querySelectorAll('a[href^="#"]').forEach(anchor => {
+                anchor.addEventListener('click', function (e) {
+                    e.preventDefault();
+                    const target = document.querySelector(this.getAttribute('href'));
+                    if (target) {
+                        target.scrollIntoView({
+                            behavior: 'smooth',
+                            block: 'start'
+                        });
+                    }
+                });
+            });
+
+            // Handle window resize for responsive adjustments
+            let resizeTimer;
+            window.addEventListener('resize', function () {
+                clearTimeout(resizeTimer);
+                resizeTimer = setTimeout(function () {
+                    checkReveal();
+                }, 250);
+            });
+
+            // Add parallax effect on hero
+            window.addEventListener('scroll', function() {
+                const hero = document.querySelector('.hero');
+                const scrolled = window.pageYOffset;
+                if (scrolled < hero.offsetHeight) {
+                    hero.style.transform = `translateY(${scrolled * 0.3}px)`;
+                    hero.style.opacity = 1 - (scrolled * 0.002);
+                }
+            });
+        });
+    </script>
+</body>
+</html>
